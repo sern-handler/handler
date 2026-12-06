@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.2.7](https://github.com/sern-handler/handler/compare/v4.2.6...v4.2.7) (2026-12-06)
+
+
+### Bug Fixes
+
+* bump-deps ([bcc7607](https://github.com/sern-handler/handler/commit/bcc7607112f4ec2f4d9054e278230fd56807ef0c))
+
 ## [4.2.6](https://github.com/sern-handler/handler/compare/v4.2.5...v4.2.6) (2025-09-22)
 
 
